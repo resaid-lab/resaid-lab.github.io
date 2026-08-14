@@ -1,6 +1,6 @@
 ---
 title: "Bias Testing and Mitigation in Black Box LLMs using Metamorphic Relations"
-authors: "Sina Salimian, Gias Uddin, Sumon Biswas, Nafid Enan, Henry Leung"
+authors: "Sina Salimian, Gias Uddin, Sumon Biswas, Henry Leung"
 venue: "ACM Transactions on Software Engineering and Methodology"
 venue_short: "TOSEM"
 year: 2026
@@ -31,7 +31,7 @@ abstract: >
 bibtex: |
   @article{salimian2026bias,
     title={Bias Testing and Mitigation in Black Box LLMs using Metamorphic Relations},
-    author={Salimian, Sina and Uddin, Gias and Biswas, Sumon and Enan, Nafid and Leung, Henry},
+    author={Salimian, Sina and Uddin, Gias and Biswas, Sumon and Leung, Henry},
     journal={ACM Transactions on Software Engineering and Methodology (TOSEM)},
     year={2026}
   }
