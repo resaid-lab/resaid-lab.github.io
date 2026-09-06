@@ -137,7 +137,7 @@
     {{ $k12 := where site.RegularPages "Section" "people" }}
     {{ $k12  = where $k12 ".Params.role" "k12" }}
     {{ if $k12 }}
-    <p class="students-header students-header-spaced">High School</p>
+    <p class="students-header students-header-spaced">K-12 Interns</p>
     <div class="people-grid">
       {{ range $k12 }}{{ partial "person-card.html" . }}{{ end }}
     </div>
