@@ -109,7 +109,7 @@
     {{ if $phd }}
     <p class="students-header">Ph.D. Students</p>
     <div class="people-grid">
-      {{ range $phd }}{{ partial "person-card.html" . }}{{ end }}
+      {{ range $phd.ByTitle }}{{ partial "person-card.html" . }}{{ end }}
     </div>
     {{ end }}
 
@@ -119,7 +119,7 @@
     {{ if $ms }}
     <p class="students-header students-header-spaced">M.S. Students</p>
     <div class="people-grid">
-      {{ range $ms }}{{ partial "person-card.html" . }}{{ end }}
+      {{ range $ms.ByTitle }}{{ partial "person-card.html" . }}{{ end }}
     </div>
     {{ end }}
 
@@ -129,7 +129,7 @@
     {{ if $ug }}
     <p class="students-header students-header-spaced">Undergraduate Researchers</p>
     <div class="people-grid">
-      {{ range $ug }}{{ partial "person-card.html" . }}{{ end }}
+      {{ range $ug.ByTitle }}{{ partial "person-card.html" . }}{{ end }}
     </div>
     {{ end }}
 
@@ -139,7 +139,7 @@
     {{ if $k12 }}
     <p class="students-header students-header-spaced">K-12 Interns</p>
     <div class="people-grid">
-      {{ range $k12 }}{{ partial "person-card.html" . }}{{ end }}
+      {{ range $k12.ByTitle }}{{ partial "person-card.html" . }}{{ end }}
     </div>
     {{ end }}
   </div>
