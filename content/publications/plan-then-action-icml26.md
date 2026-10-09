@@ -1,6 +1,6 @@
 ---
 title: "Plan Then Action: High-Level Planning Guidance Reinforcement Learning for LLM Reasoning"
-authors: "Zhihao Dou, Qinjian Zhao, Zhongwei Wan, Dinggen Zhang, Weida Wang, Towsif Raiyan, Benteng Chen, Qingtao Pan, Yang Ouyang, Zhiqiang Gao, Shufei Zhang, Sumon Biswas"
+authors: "Zhihao Dou, Qinjian Zhao, Zhongwei Wan, Dinggen Zhang, Weida Wang, Towsif Raiyan, Benteng Chen, Qingtao Pan, Yang Ouyang, Chaoda Song, Zhiqiang Gao, Shufei Zhang, Sumon Biswas"
 venue: "43rd International Conference on Machine Learning"
 venue_short: "ICML"
 year: 2026
@@ -34,7 +34,7 @@ bibtex: |
   @inproceedings{dou2026plan,
     title={Plan Then Action: High-Level Planning Guidance Reinforcement Learning for LLM Reasoning},
     author={Dou, Zhihao and Zhao, Qinjian and Wan, Zhongwei and Zhang, Dinggen and Wang, Weida and Raiyan, Towsif
-            and Chen, Benteng and Pan, Qingtao and Ouyang, Yang and Gao, Zhiqiang and Zhang, Shufei and Biswas, Sumon},
+            and Chen, Benteng and Pan, Qingtao and Ouyang, Yang and Song, Chaoda and Gao, Zhiqiang and Zhang, Shufei and Biswas, Sumon},
     booktitle={Proceedings of the 43rd International Conference on Machine Learning},
     year={2026}
   }
