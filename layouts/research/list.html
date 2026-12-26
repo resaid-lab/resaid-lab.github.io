@@ -49,4 +49,34 @@
     <a href="{{ "/publications/" | relURL }}" class="view-all">All publications &rarr;</a>
   </div>
 </section>
+
+{{ with hugo.Data.funding }}
+<section class="section" id="funding">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Funding and Support</h2>
+      <p class="section-subtitle">
+        We gratefully acknowledge the sponsors of our current and recent research.
+      </p>
+    </div>
+
+    <div class="research-themes-grid">
+      {{ range . }}
+      <div class="research-theme-item">
+        <h3>{{ .title }}</h3>
+        <p>{{ .sponsor }}</p>
+        <p>{{ .role }}</p>
+        <p>{{ .period }}</p>
+      </div>
+      {{ end }}
+    </div>
+
+    <p class="section-subtitle funding-note">
+      Undergraduate researchers in the lab have also been supported by the Sponsored
+      Summer Research Programs (SSRP) at Case Western Reserve University and the
+      NSF-funded AIRE program at the Ohio Supercomputer Center.
+    </p>
+  </div>
+</section>
+{{ end }}
 {{ end }}

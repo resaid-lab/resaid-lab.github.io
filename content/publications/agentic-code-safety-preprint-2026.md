@@ -6,7 +6,7 @@ venue_short: "ASE"
 year: 2026
 date: 2026-11-16
 pdf: ""
-doi: ""
+doi: "https://doi.org/10.1145/3832783.3834393"
 arxiv: "https://arxiv.org/abs/2605.30777"
 code: "https://github.com/resaid-lab/what_breaks_when_LLMs_code"
 data: ""
@@ -36,6 +36,8 @@ bibtex: |
     title={What Breaks When LLMs Code? Characterizing Operational Safety Failures of Agentic Code Assistants},
     author={Hasan, Alif Al and Biswas, Sumon},
     booktitle={Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering (ASE)},
-    year={2026}
+    year={2026},
+    pages={790--802},
+    doi={10.1145/3832783.3834393}
   }
 ---

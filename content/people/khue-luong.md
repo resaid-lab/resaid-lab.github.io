@@ -1,5 +1,5 @@
 ---
-title: "Maximillian Schulten"
+title: "Khue Luong"
 role: "undergrad"
 role_label: "Undergraduate Researcher"
 position: "Undergraduate Research Assistant"
@@ -9,7 +9,7 @@ website: ""
 github: ""
 scholar: ""
 photo: ""
-research_interests: "Software engineering, AI systems"
+research_interests: ""
 bio: "Undergraduate research assistant in the reSAID Lab."
-date: 2024-08-15
+date: 2025-08-15
 ---

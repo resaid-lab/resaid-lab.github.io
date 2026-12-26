@@ -6,7 +6,7 @@ venue_short: "TOSEM"
 year: 2026
 date: 2026-07-12
 pdf: ""
-doi: ""
+doi: "https://doi.org/10.1145/3841176"
 arxiv: "https://arxiv.org/abs/2512.00556"
 code: ""
 data: ""
@@ -33,6 +33,7 @@ bibtex: |
     title={Bias Testing and Mitigation in Black Box LLMs using Metamorphic Relations},
     author={Salimian, Sina and Uddin, Gias and Biswas, Sumon and Leung, Henry},
     journal={ACM Transactions on Software Engineering and Methodology (TOSEM)},
-    year={2026}
+    year={2026},
+    doi={10.1145/3841176}
   }
 ---

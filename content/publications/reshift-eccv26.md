@@ -6,7 +6,7 @@ venue_short: "ECCV"
 year: 2026
 date: 2026-09-08
 pdf: "/uploads/reshift-eccv26.pdf"
-doi: ""
+doi: "https://doi.org/10.1007/978-3-032-37627-5_9"
 arxiv: "https://arxiv.org/abs/2607.00361"
 code: ""
 data: ""
@@ -31,6 +31,10 @@ bibtex: |
     title={ReShift: Aha-Moment-Driven Reasoning-Level Backdoor Attacks on Vision--Language Models},
     author={Dou, Zhihao and Zhao, Qinjian and Gao, Zhiqiang and Biswas, Sumon},
     booktitle={Proceedings of the European Conference on Computer Vision (ECCV)},
-    year={2026}
+    year={2026},
+    series={Lecture Notes in Computer Science},
+    publisher={Springer},
+    pages={153--171},
+    doi={10.1007/978-3-032-37627-5_9}
   }
 ---

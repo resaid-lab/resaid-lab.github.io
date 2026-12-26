@@ -1,5 +1,6 @@
 ---
-title: "Devak Pardasani"
+title: "Maximilian Schulten"
+aliases: ["/people/maximillian-schulten/"]
 role: "undergrad"
 role_label: "Undergraduate Researcher"
 position: "Undergraduate Research Assistant"
@@ -9,7 +10,7 @@ website: ""
 github: ""
 scholar: ""
 photo: ""
-research_interests: ""
+research_interests: "Software engineering, AI systems"
 bio: "Undergraduate research assistant in the reSAID Lab."
-date: 2025-08-15
+date: 2024-08-15
 ---

@@ -6,7 +6,7 @@ venue_short: "ESEM"
 year: 2026
 date: 2026-08-15
 pdf: ""
-doi: ""
+doi: "https://doi.org/10.4230/LIPIcs.ESEM.2026.35"
 arxiv: "https://arxiv.org/abs/2607.16564"
 code: ""
 data: ""
@@ -27,6 +27,10 @@ bibtex: |
     title={ReqGenX: An Empirical Study of Atomic Decomposition, Artifact Regeneration, and Reconstruction for Legacy SRS Documents},
     author={Ayon, Ragib Shahariar and Fahmi, Rayed and Biswas, Sumon and Ahmed, Shibbir},
     booktitle={Proceedings of the ACM/IEEE International Symposium on Empirical Software Engineering and Measurement (ESEM)},
-    year={2026}
+    year={2026},
+    series={Leibniz International Proceedings in Informatics (LIPIcs)},
+    volume={394},
+    pages={35:1--35:20},
+    doi={10.4230/LIPIcs.ESEM.2026.35}
   }
 ---
